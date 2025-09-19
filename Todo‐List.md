@@ -17,7 +17,7 @@ local storage so they remain even after the page is refreshed.
 
 ### 1️⃣ Clone or Download
 ```bash
-git clone https://github.com/<your-username>/todo-list.git
+git clone https://github.com/Vedant-Khot/todo-list.git
 cd todo-list
 
 
