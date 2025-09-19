@@ -1,4 +1,4 @@
-# Configure Git (one time)
+## Configure Git (one time)
 
 ```bash
 git config --global user.name "Your Name"
@@ -19,7 +19,7 @@ git remote add origin https://github.com/username/my-project.git
 git push -u origin main
 ```
 
-# Daily workflow (safe, simple)
+## Daily workflow (safe, simple)
 ```bash
 git status               # see changed files
 git pull                 # get remote updates
