@@ -101,4 +101,7 @@ This is the core of the app. We'll add some fake tasks in HTML to style them.
 ---
 
 ## 📬 Submission
-1.  Commit your `index.html` and `style.css` files.
+1. The file structure is provided , first clone it and then start working 
+2.  Commit your `index.html` and `style.css` files into different folders with your name.
+3. As this task is very small we cannot divide it into sub-tasks , everyone has to do whole task
+4. Last date of submission is 2nd Oct 2025
